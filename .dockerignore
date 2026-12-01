@@ -1,0 +1,17 @@
+.git
+.trae
+**/node_modules
+**/target
+**/dist
+**/.env*
+**/*.local
+**/*.log
+**/*.zip
+**/*.docx
+**/*.xlsx
+**/*.py
+**/backups
+work
+outputs
+deployment
+README.md

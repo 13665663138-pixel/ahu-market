@@ -1,0 +1,8 @@
+Original project: https://github.com/zjh847/campus-secondhand
+Original local checkout: commit 43f26f2 (main).
+
+This repository contains the current adapted campus market application and its deployment configuration.
+The upstream repository and local working checkout are preserved.
+Old maintenance scripts, personal editor rules, thesis documents, local credentials, database backups and Git history are excluded from this upload.
+
+Prepared: 2026-11-28
